@@ -1,20 +1,20 @@
 {
   "edicao": "02",
   "mes": "Dezembro de 2026",
-  "assunto": "[A DEFINIR — depende da imersão]",
-  "preheader": "[A DEFINIR]",
+  "assunto": "Ver antes de decidir",
+  "preheader": "Dois dias de imersão em IA com a Fabiana, um escritório integrado sem obra pesada e quando o drywall resolve.",
   "capa": {
     "src": "assets/projetos/marketing-2.jpg",
     "legenda": "Sala de reunião do novo escritório de uma empresa de marketing — imagem do projeto"
   },
-  "titulo": "[A DEFINIR]",
-  "abertura": "Olá!\n\n[A DEFINIR — abertura ligando a imersão em IA ao trabalho do escritório]",
+  "titulo": "Ver antes de *decidir*",
+  "abertura": "Olá!\n\nNo fim de novembro, a Fabiana Costa, minha sócia, e eu fomos até São Mateus, no Espírito Santo, para dois dias de imersão em inteligência artificial aplicada à arquitetura.\n\nFomos atrás de uma coisa: fazer você **ver o projeto mais cedo** e decidir com mais segurança. Nesta edição conto o que trouxemos de lá e mostro um escritório em que uma escolha técnica simples mudou o jeito de uma equipe trabalhar.",
   "secoes": [
     {
       "tipo": "padrao",
       "rotulo": "Bastidor",
-      "titulo": "[A DEFINIR — imersão em IA com Fabiana]",
-      "corpo": "[A DEFINIR]"
+      "titulo": "Dois dias de imersão em *IA*",
+      "corpo": "Nos dias 28 e 29 de novembro, participamos da **Imersão Infinity**, do Studio GC8, conduzida pelo arquiteto Giuliano Coradini, na Assenor, em São Mateus (ES). Foram cerca de 14 horas: um dia de conceitos e um dia inteiro de prática.\n\nNa prática, colocamos a mão em três frentes:\n\n- modelagem no SketchUp com apoio de IA e, a partir dela, imagens e vídeos realistas gerados por nós mesmas\n- detalhamento de interiores (banheiro, bancada, cozinha, marcenaria) e quantitativos de obra\n- leitura de normas da prefeitura e estudo de viabilidade antes do primeiro traço\n\nO que isso muda para você: ==você vê seu projeto em imagem realista muito mais cedo== e decide com segurança. Detalhamentos e quantitativos ficam prontos mais rápido e com menos erro, e a obra começa com tudo decidido.\n\nA IA acelera o trabalho técnico. O olhar e as escolhas continuam nossos."
     },
     {
       "tipo": "padrao",
@@ -34,9 +34,9 @@
   ],
   "cta": {
     "titulo": "Vamos decidir bem, *juntos.*",
-    "texto": "Tem um espaço — casa, loja, escritório — que precisa mudar? Me conte em uma conversa de 20 minutos, sem compromisso.",
+    "texto": "Quer ver seu espaço em imagem realista antes de decidir? Me conte em uma conversa de 20 minutos, sem compromisso.",
     "botao": "Quero conversar",
-    "zap": "Olá Aline, li o Cafezinho Coado e quero conversar sobre um projeto."
+    "zap": "Olá Aline, li o Cafezinho Coado e quero ver meu espaço antes de decidir."
   },
   "bloco": "A",
   "rodape": "Você recebe este e-mail porque já teve contato com o escritório.",
