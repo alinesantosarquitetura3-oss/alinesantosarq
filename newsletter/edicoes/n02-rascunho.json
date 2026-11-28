@@ -40,5 +40,6 @@
   },
   "bloco": "A",
   "rodape": "Você recebe este e-mail porque já teve contato com o escritório.",
-  "desapego": true
+  "desapego": true,
+  "desapegoImg": "assets/desapego-card-circular.jpg"
 }

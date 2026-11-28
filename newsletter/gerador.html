@@ -206,6 +206,11 @@ details.guide strong{font-weight:500;color:var(--cream);}
         <label for="fRodape">Texto da frase</label>
         <input type="text" id="fRodape">
         <label class="check"><input type="checkbox" id="fDesapego"> Incluir bloco do Desapego na Obra</label>
+        <label for="fDesapegoImg">Arte do card do Desapego</label>
+        <select id="fDesapegoImg">
+          <option value="assets/desapego-bloco.jpg">Clássico (Nº 01) — "ganhar um novo cômodo"</option>
+          <option value="assets/desapego-card-circular.jpg">Laranja — "Deve voltar a circular"</option>
+        </select>
       </fieldset>
 
     </div>
@@ -277,6 +282,10 @@ const FRASES_RODAPE={
   A:'Você recebe este e-mail porque já teve contato com o escritório.',
   B:'Você recebe este e-mail porque em algum momento trocamos contatos — se preferir não receber, é só sair abaixo.',
   C:'Você recebe este e-mail porque sua loja já esteve em nossos projetos e especificações.'
+};
+const DESAPEGO_CARDS={
+  'assets/desapego-bloco.jpg':'Desapego na Obra: que tal ganhar um novo cômodo… sem gastar nada? É só vender as sobras da sua obra na comunidade Desapego na Obra. desapegonaobra.com.br',
+  'assets/desapego-card-circular.jpg':'Desapego na Obra: material parado não deve virar perda. Deve voltar a circular. Anuncie porcelanato, tinta, louças e ferragens da sua obra na comunidade Desapego na Obra, em Goiânia. desapegonaobra.com.br'
 };
 const FB="'Jost',Helvetica,Arial,sans-serif";
 const FD="'Cormorant Garamond',Georgia,'Times New Roman',serif";
@@ -388,7 +397,7 @@ function buildEmail(d){
     return `${cab}\n${renderCorpo(corpo,true)}</td></tr>`;
   }).join('\n');
 
-  const desapegoHtml=d.desapego?`\n<tr><td class="pad" style="padding:0 48px 44px 48px;"><a href="https://www.desapegonaobra.com.br" target="_blank"><img src="${SITE}assets/desapego-bloco.jpg" alt="Desapego na Obra: que tal ganhar um novo cômodo… sem gastar nada? É só vender as sobras da sua obra na comunidade Desapego na Obra. desapegonaobra.com.br" width="504" style="display:block;width:504px;max-width:100%;height:auto;border:0;"></a></td></tr>`:'';
+  const desapegoHtml=d.desapego?`\n<tr><td class="pad" style="padding:0 48px 44px 48px;"><a href="https://www.desapegonaobra.com.br" target="_blank"><img src="${esc(asset(d.desapegoImg||'assets/desapego-bloco.jpg'))}" alt="${esc(DESAPEGO_CARDS[d.desapegoImg]||DESAPEGO_CARDS['assets/desapego-bloco.jpg'])}" width="504" style="display:block;width:504px;max-width:100%;height:auto;border:0;"></a></td></tr>`:'';
 
   const zapUrl=`https://wa.me/${ZAP}?text=${encodeURIComponent(d.cta.zap)}`;
 
@@ -430,7 +439,7 @@ function fillForm(){
   $('fCapaSrc').value=data.capa.src;$('fCapaLegenda').value=data.capa.legenda;
   $('fCtaTitulo').value=data.cta.titulo;$('fCtaTexto').value=data.cta.texto;
   $('fCtaBotao').value=data.cta.botao;$('fCtaZap').value=data.cta.zap;
-  $('fBloco').value=data.bloco;$('fRodape').value=data.rodape;$('fDesapego').checked=!!data.desapego;
+  $('fBloco').value=data.bloco;$('fRodape').value=data.rodape;$('fDesapego').checked=!!data.desapego;$('fDesapegoImg').value=data.desapegoImg||'assets/desapego-bloco.jpg';
   renderSecForm();
 }
 function renderSecForm(){
@@ -467,7 +476,7 @@ function readForm(){
   data.capa.src=$('fCapaSrc').value;data.capa.legenda=$('fCapaLegenda').value;
   data.cta.titulo=$('fCtaTitulo').value;data.cta.texto=$('fCtaTexto').value;
   data.cta.botao=$('fCtaBotao').value;data.cta.zap=$('fCtaZap').value;
-  data.bloco=$('fBloco').value;data.rodape=$('fRodape').value;data.desapego=$('fDesapego').checked;
+  data.bloco=$('fBloco').value;data.rodape=$('fRodape').value;data.desapego=$('fDesapego').checked;data.desapegoImg=$('fDesapegoImg').value;
 }
 let t=null;
 function refresh(fill){
