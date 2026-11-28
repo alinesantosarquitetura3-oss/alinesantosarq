@@ -135,7 +135,7 @@ details.guide strong{font-weight:500;color:var(--cream);}
         <div class="g-body">
           <ol>
             <li>Preencha os campos abaixo — o e-mail ao lado se atualiza sozinho.</li>
-            <li>Suba as fotos novas para a pasta <strong>assets/</strong> do site (peça aqui no chat que eu subo). Nos campos de imagem, basta escrever <strong>assets/nome-da-foto.jpg</strong>.</li>
+            <li>Suba as fotos novas para a pasta <strong>assets/</strong> do site e gere o logo da edição (<strong>cafezinho-logo-nNN.png</strong>, com número e mês) — peça no chat do Claude que ele faz as duas coisas. Nos campos de imagem, basta escrever <strong>assets/nome-da-foto.jpg</strong>.</li>
             <li>Clique em <strong>Copiar HTML para o Brevo</strong>.</li>
             <li>No Brevo: Campanhas → Criar uma campanha de e-mail → Criação → <strong>Cole seu código</strong> → cole tudo → Salvar.</li>
             <li>Envie um teste para você antes de disparar. Plano gratuito: <strong>300 e-mails/dia</strong> — um bloco por dia.</li>
@@ -412,7 +412,7 @@ function buildEmail(d){
 <div style="display:none;max-height:0;overflow:hidden;opacity:0;color:#0A0A0A;">${esc(d.preheader)}</div>
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#0A0A0A" style="background:#0A0A0A;"><tr><td align="center" style="padding:24px 0;">
 <table role="presentation" class="wrap" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#0D0F0D" style="width:600px;max-width:600px;table-layout:fixed;background:#0D0F0D;">
-<tr><td class="pad" style="padding:28px 48px 20px 48px;border-bottom:1px solid #2A2724;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td align="left" valign="middle"><img src="${SITE}assets/cafezinho-logo.png" alt="Cafezinho Coado com Arquitetura · Nº ${numCurto} · ${esc(d.mes)}" width="184" style="display:block;width:184px;max-width:184px;max-width:100%;height:auto;border:0;"></td><td align="right" valign="middle" style="padding-top:17px;"><img src="${SITE}assets/logo-alma.png" alt="alinesantos | arq — arquitetura com alma" width="170" style="display:block;width:170px;max-width:170px;max-width:100%;height:auto;border:0;margin-left:auto;"></td></tr></table></td></tr>
+<tr><td class="pad" style="padding:28px 48px 20px 48px;border-bottom:1px solid #2A2724;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td align="left" valign="middle"><img src="${SITE}assets/${num2==='01'?'cafezinho-logo.png':'cafezinho-logo-n'+num2+'.png'}" alt="Cafezinho Coado com Arquitetura · Nº ${numCurto} · ${esc(d.mes)}" width="184" style="display:block;width:184px;max-width:184px;max-width:100%;height:auto;border:0;"></td><td align="right" valign="middle" style="padding-top:17px;"><img src="${SITE}assets/logo-alma.png" alt="alinesantos | arq — arquitetura com alma" width="170" style="display:block;width:170px;max-width:170px;max-width:100%;height:auto;border:0;margin-left:auto;"></td></tr></table></td></tr>
 <tr><td class="pad" style="padding:28px 48px 0 48px;">${IMG(d.capa.src,d.capa.legenda)}</td></tr>
 <tr><td class="pad" style="padding:12px 48px 0 48px;"><p style="margin:0;font-family:${FB};font-size:11px;letter-spacing:1px;color:#A79E92;font-style:italic;">${esc(d.capa.legenda)}</p></td></tr>
 <tr><td class="pad" style="padding:44px 48px 8px 48px;"><p style="margin:0 0 14px 0;font-family:${FB};font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#BE6718;">— Uma conversa a cada quinze dias</p>
