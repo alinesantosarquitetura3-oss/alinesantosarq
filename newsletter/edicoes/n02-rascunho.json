@@ -1,0 +1,44 @@
+{
+  "edicao": "02",
+  "mes": "Dezembro de 2026",
+  "assunto": "[A DEFINIR — depende da imersão]",
+  "preheader": "[A DEFINIR]",
+  "capa": {
+    "src": "assets/projetos/marketing-2.jpg",
+    "legenda": "Sala de reunião do novo escritório de uma empresa de marketing — imagem do projeto"
+  },
+  "titulo": "[A DEFINIR]",
+  "abertura": "Olá!\n\n[A DEFINIR — abertura ligando a imersão em IA ao trabalho do escritório]",
+  "secoes": [
+    {
+      "tipo": "padrao",
+      "rotulo": "Bastidor",
+      "titulo": "[A DEFINIR — imersão em IA com Fabiana]",
+      "corpo": "[A DEFINIR]"
+    },
+    {
+      "tipo": "padrao",
+      "rotulo": "Projeto do mês",
+      "titulo": "Um escritório integrado, *sem obra pesada*",
+      "corpo": "img: assets/projetos/marketing-5.jpg | Escritório de uma empresa de marketing — estações integradas e salas envidraçadas (imagem do projeto)\nimg2: assets/projetos/marketing-1.jpg | Sala de reunião em carvalho e mármore escuro | assets/projetos/marketing-4.jpg | Divisórias em vidro e alumínio preto\n\nPara uma **empresa de marketing**, o pedido era um escritório em que as equipes trabalhassem juntas, se enxergando e conversando sem barreiras.\n\nA resposta foi uma **planta totalmente integrada** entre todos os setores. Onde era preciso separar, nas salas de reunião e de direção, escolhemos a solução técnica mais prática: ==gesso acartonado com esquadrias de alumínio preto e vidro==.\n\n- divisórias que separam os ambientes sem bloquear a luz nem a visão\n- obra mais rápida e mais limpa do que levantar alvenaria\n- cores suaves nas paredes, no piso e no teto para ampliar o espaço\n- carvalho e mármore escuro só nos pontos de destaque\n\nO resultado é um escritório que parece maior do que é, com a equipe trabalhando à vista uma da outra."
+    },
+    {
+      "tipo": "colunas",
+      "rotulo": "Decisão antes da estética",
+      "titulo": "Drywall ou alvenaria?",
+      "colT1": "Quando o drywall resolve",
+      "colL1": "Divisões internas de escritórios e lojas\nObra que precisa ser rápida e limpa\nLayout que pode mudar no futuro\nElétrica e dados embutidos na parede",
+      "colT2": "Quando pede mais atenção",
+      "colL2": "Paredes externas e estruturais\nTV, prateleira ou bancada sem reforço previsto\nÁreas molhadas sem placa específica\nSalas que exigem alto isolamento acústico"
+    }
+  ],
+  "cta": {
+    "titulo": "Vamos decidir bem, *juntos.*",
+    "texto": "Tem um espaço — casa, loja, escritório — que precisa mudar? Me conte em uma conversa de 20 minutos, sem compromisso.",
+    "botao": "Quero conversar",
+    "zap": "Olá Aline, li o Cafezinho Coado e quero conversar sobre um projeto."
+  },
+  "bloco": "A",
+  "rodape": "Você recebe este e-mail porque já teve contato com o escritório.",
+  "desapego": true
+}
