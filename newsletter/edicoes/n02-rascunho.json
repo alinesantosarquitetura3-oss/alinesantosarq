@@ -4,7 +4,7 @@
   "assunto": "Ver antes de decidir",
   "preheader": "Dois dias de imersão em IA com a Fabiana, um escritório integrado sem obra pesada e quando o drywall resolve.",
   "capa": {
-    "src": "assets/imersao-capa.jpg",
+    "src": "assets/imersao-capa-pro.jpg",
     "legenda": "Na Imersão Infinity, do Studio GC8, em São Mateus (ES)"
   },
   "titulo": "Ver antes de *decidir*",
@@ -14,7 +14,7 @@
       "tipo": "padrao",
       "rotulo": "Bastidor",
       "titulo": "Dois dias de imersão em *IA*",
-      "corpo": "img2: assets/imersao-sala.jpg | Primeiro dia da imersão, com um projeto do escritório aberto no notebook | assets/imersao-grupo.jpg | No intervalo, com colegas da imersão\n\nNos dias 28 e 29 de novembro, participamos da **Imersão Infinity**, do Studio GC8, conduzida pelo arquiteto Giuliano Coradini, na Assenor, em São Mateus (ES). Foram cerca de 14 horas: um dia de conceitos e um dia inteiro de prática.\n\nNa prática, colocamos a mão em três frentes:\n\n- modelagem no SketchUp com apoio de IA e, a partir dela, imagens e vídeos realistas gerados por nós mesmas\n- detalhamento de interiores (banheiro, bancada, cozinha, marcenaria) e quantitativos de obra\n- leitura de normas da prefeitura e estudo de viabilidade antes do primeiro traço\n\nO que isso muda para você: ==você vê seu projeto em imagem realista muito mais cedo== e decide com segurança. Detalhamentos e quantitativos ficam prontos mais rápido e com menos erro, e a obra começa com tudo decidido.\n\nA IA acelera o trabalho técnico. O olhar e as escolhas continuam nossos."
+      "corpo": "img2: assets/imersao-fala.jpg | Aline Santos durante a Imersão Infinity | assets/imersao-pratica.jpg | Atenção ao conteúdo, com o notebook aberto\n\nNos dias 28 e 29 de novembro, participamos da **Imersão Infinity**, do Studio GC8, conduzida pelo arquiteto Giuliano Coradini, na Assenor, em São Mateus (ES). Foram cerca de 14 horas: um dia de conceitos e um dia inteiro de prática.\n\nNa prática, colocamos a mão em três frentes:\n\n- modelagem no SketchUp com apoio de IA e, a partir dela, imagens e vídeos realistas gerados por nós mesmas\n- detalhamento de interiores (banheiro, bancada, cozinha, marcenaria) e quantitativos de obra\n- leitura de normas da prefeitura e estudo de viabilidade antes do primeiro traço\n\nO que isso muda para você: ==você vê seu projeto em imagem realista muito mais cedo== e decide com segurança. Detalhamentos e quantitativos ficam prontos mais rápido e com menos erro, e a obra começa com tudo decidido.\n\nA IA acelera o trabalho técnico. O olhar e as escolhas continuam nossos."
     },
     {
       "tipo": "padrao",
