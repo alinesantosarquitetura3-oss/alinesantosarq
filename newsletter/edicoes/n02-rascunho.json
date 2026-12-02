@@ -2,26 +2,26 @@
   "edicao": "02",
   "mes": "Dezembro de 2026",
   "assunto": "Ver antes de decidir",
-  "preheader": "Dois dias de imersão em IA com a Fabiana, um escritório integrado sem obra pesada e quando o drywall resolve.",
+  "preheader": "Aline Santos e Fabiana Costa na Imersão Infinity, um escritório integrado sem obra pesada e quando o drywall resolve.",
   "capa": {
     "src": "assets/imersao/carrossel.gif",
     "legenda": "Imersão Infinity, em São Mateus (ES) — as fotos passam sozinhas; toque para abrir a galeria",
     "link": "https://alinesantosarquitetura.com.br/imersao-infinity.html"
   },
-  "titulo": "Ver antes de *decidir*",
-  "abertura": "Olá!\n\nNo fim de novembro, a Fabiana Costa, minha sócia, e eu fomos até São Mateus, no Espírito Santo, para dois dias de imersão em inteligência artificial aplicada à arquitetura.\n\nFomos atrás de uma coisa: fazer você **ver o projeto mais cedo** e decidir com mais segurança. Nesta edição conto o que trouxemos de lá e mostro um escritório em que uma escolha técnica simples mudou o jeito de uma equipe trabalhar.",
+  "titulo": "Dois dias de imersão em *IA*",
+  "abertura": "Nos dias 28 e 29 de novembro, as arquitetas **Aline Santos e Fabiana Costa**, sócias do escritório, participaram da **Imersão Infinity**, do Studio GC8, conduzida pelo arquiteto Giuliano Coradini, na Assenor, em São Mateus (ES).\n\nForam cerca de 14 horas: um dia de conceitos e um dia inteiro de prática, com um objetivo claro: fazer o cliente **ver o projeto mais cedo** e decidir com mais segurança.",
   "secoes": [
     {
       "tipo": "padrao",
-      "rotulo": "Bastidor",
-      "titulo": "Dois dias de imersão em *IA*",
-      "corpo": "Nos dias 28 e 29 de novembro, participamos da **Imersão Infinity**, do Studio GC8, conduzida pelo arquiteto Giuliano Coradini, na Assenor, em São Mateus (ES). Foram cerca de 14 horas: um dia de conceitos e um dia inteiro de prática.\n\nNa prática, colocamos a mão em três frentes:\n\n- modelagem no SketchUp com apoio de IA e, a partir dela, imagens e vídeos realistas gerados por nós mesmas\n- detalhamento de interiores (banheiro, bancada, cozinha, marcenaria) e quantitativos de obra\n- leitura de normas da prefeitura e estudo de viabilidade antes do primeiro traço\n\nO que isso muda para você: ==você vê seu projeto em imagem realista muito mais cedo== e decide com segurança. Detalhamentos e quantitativos ficam prontos mais rápido e com menos erro, e a obra começa com tudo decidido.\n\nA IA acelera o trabalho técnico. O olhar e as escolhas continuam nossos."
+      "rotulo": "Na prática",
+      "titulo": "Ver antes de *decidir*",
+      "corpo": "Na imersão, as duas colocaram a mão em três frentes:\n\n- modelagem no SketchUp com apoio de IA e, a partir dela, imagens e vídeos realistas gerados por elas mesmas\n- detalhamento de interiores (banheiro, bancada, cozinha, marcenaria) e quantitativos de obra\n- leitura de normas da prefeitura e estudo de viabilidade antes do primeiro traço\n\nPara quem contrata o escritório, a mudança é direta: ==o projeto aparece em imagem realista muito mais cedo==, e a decisão fica mais segura. Detalhamentos e quantitativos ficam prontos mais rápido e com menos erro, e a obra começa com tudo decidido.\n\n“A IA acelera o trabalho técnico. O olhar e as escolhas continuam nossos”, resume Aline."
     },
     {
       "tipo": "padrao",
       "rotulo": "Projeto do mês",
       "titulo": "Um escritório integrado, *sem obra pesada*",
-      "corpo": "img: assets/projetos/marketing-5.jpg | Escritório de uma empresa de marketing — estações integradas e salas envidraçadas (imagem do projeto)\nimg2: assets/projetos/marketing-1.jpg | Sala de reunião em carvalho e mármore escuro | assets/projetos/marketing-4.jpg | Divisórias em vidro e alumínio preto\n\nPara uma **empresa de marketing**, o pedido era um escritório em que as equipes trabalhassem juntas, se enxergando e conversando sem barreiras.\n\nA resposta foi uma **planta totalmente integrada** entre todos os setores. Onde era preciso separar, nas salas de reunião e de direção, escolhemos a solução técnica mais prática: ==gesso acartonado com esquadrias de alumínio preto e vidro==.\n\n- divisórias que separam os ambientes sem bloquear a luz nem a visão\n- obra mais rápida e mais limpa do que levantar alvenaria\n- cores suaves nas paredes, no piso e no teto para ampliar o espaço\n- carvalho e mármore escuro só nos pontos de destaque\n\nO resultado é um escritório que parece maior do que é, com a equipe trabalhando à vista uma da outra."
+      "corpo": "img: assets/projetos/marketing-5.jpg | Escritório de uma empresa de marketing — estações integradas e salas envidraçadas (imagem do projeto)\nimg2: assets/projetos/marketing-1.jpg | Sala de reunião em carvalho e mármore escuro | assets/projetos/marketing-4.jpg | Divisórias em vidro e alumínio preto\n\nPara uma **empresa de marketing**, o pedido era um escritório em que as equipes trabalhassem juntas, se enxergando e conversando sem barreiras.\n\nA resposta foi uma **planta totalmente integrada** entre todos os setores. Onde era preciso separar, nas salas de reunião e de direção, o escritório escolheu a solução técnica mais prática: ==gesso acartonado com esquadrias de alumínio preto e vidro==.\n\n- divisórias que separam os ambientes sem bloquear a luz nem a visão\n- obra mais rápida e mais limpa do que levantar alvenaria\n- cores suaves nas paredes, no piso e no teto para ampliar o espaço\n- carvalho e mármore escuro só nos pontos de destaque\n\nO resultado é um escritório que parece maior do que é, com a equipe trabalhando à vista uma da outra."
     },
     {
       "tipo": "colunas",
@@ -35,7 +35,7 @@
   ],
   "cta": {
     "titulo": "Vamos decidir bem, *juntos.*",
-    "texto": "Quer ver seu espaço em imagem realista antes de decidir? Me conte em uma conversa de 20 minutos, sem compromisso.",
+    "texto": "Quer ver seu espaço em imagem realista antes de decidir? Converse com o escritório em 20 minutos, sem compromisso.",
     "botao": "Quero conversar",
     "zap": "Olá Aline, li o Cafezinho Coado e quero ver meu espaço antes de decidir."
   },
