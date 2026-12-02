@@ -162,6 +162,8 @@ details.guide strong{font-weight:500;color:var(--cream);}
         <input type="text" id="fCapaSrc" placeholder="assets/minha-foto.jpg">
         <label for="fCapaLegenda">Legenda da foto</label>
         <input type="text" id="fCapaLegenda">
+        <label for="fCapaLink">Link ao clicar na capa (opcional — ex.: galeria de fotos)</label>
+        <input type="text" id="fCapaLink" placeholder="https://alinesantosarquitetura.com.br/...">
       </fieldset>
 
       <fieldset>
@@ -413,7 +415,7 @@ function buildEmail(d){
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#0A0A0A" style="background:#0A0A0A;"><tr><td align="center" style="padding:24px 0;">
 <table role="presentation" class="wrap" width="600" cellpadding="0" cellspacing="0" border="0" bgcolor="#0D0F0D" style="width:600px;max-width:600px;table-layout:fixed;background:#0D0F0D;">
 <tr><td class="pad" style="padding:28px 48px 20px 48px;border-bottom:1px solid #2A2724;"><table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0"><tr><td align="left" valign="middle"><img src="${SITE}assets/${num2==='01'?'cafezinho-logo.png':'cafezinho-logo-n'+num2+'.png'}" alt="Cafezinho Coado com Arquitetura · Nº ${numCurto} · ${esc(d.mes)}" width="184" style="display:block;width:184px;max-width:184px;max-width:100%;height:auto;border:0;"></td><td align="right" valign="middle" style="padding-top:17px;"><img src="${SITE}assets/logo-alma.png" alt="alinesantos | arq — arquitetura com alma" width="170" style="display:block;width:170px;max-width:170px;max-width:100%;height:auto;border:0;margin-left:auto;"></td></tr></table></td></tr>
-<tr><td class="pad" style="padding:28px 48px 0 48px;">${IMG(d.capa.src,d.capa.legenda)}</td></tr>
+<tr><td class="pad" style="padding:28px 48px 0 48px;">${d.capa.link?`<a href="${esc(d.capa.link)}" target="_blank">${IMG(d.capa.src,d.capa.legenda)}</a>`:IMG(d.capa.src,d.capa.legenda)}</td></tr>
 <tr><td class="pad" style="padding:12px 48px 0 48px;"><p style="margin:0;font-family:${FB};font-size:11px;letter-spacing:1px;color:#A79E92;font-style:italic;">${esc(d.capa.legenda)}</p></td></tr>
 <tr><td class="pad" style="padding:44px 48px 8px 48px;"><p style="margin:0 0 14px 0;font-family:${FB};font-size:10px;letter-spacing:3px;text-transform:uppercase;color:#BE6718;">— Uma conversa a cada quinze dias</p>
 <h1 class="h1" style="margin:0 0 22px 0;font-family:${FD};font-weight:400;font-size:48px;line-height:52px;color:#F3F0EA;">${heading(d.titulo,true)}</h1>
@@ -438,7 +440,7 @@ const F={edicao:'fEdicao',mes:'fMes',assunto:'fAssunto',preheader:'fPreview',tit
 
 function fillForm(){
   for(const k in F)$(F[k]).value=data[k]??'';
-  $('fCapaSrc').value=data.capa.src;$('fCapaLegenda').value=data.capa.legenda;
+  $('fCapaSrc').value=data.capa.src;$('fCapaLegenda').value=data.capa.legenda;$('fCapaLink').value=data.capa.link||'';
   $('fCtaTitulo').value=data.cta.titulo;$('fCtaTexto').value=data.cta.texto;
   $('fCtaBotao').value=data.cta.botao;$('fCtaZap').value=data.cta.zap;
   $('fBloco').value=data.bloco;$('fRodape').value=data.rodape;$('fDesapego').checked=!!data.desapego;$('fDesapegoImg').value=data.desapegoImg||'assets/desapego-bloco.jpg';
@@ -475,7 +477,7 @@ function renderSecForm(){
 }
 function readForm(){
   for(const k in F)data[k]=$(F[k]).value;
-  data.capa.src=$('fCapaSrc').value;data.capa.legenda=$('fCapaLegenda').value;
+  data.capa.src=$('fCapaSrc').value;data.capa.legenda=$('fCapaLegenda').value;data.capa.link=$('fCapaLink').value.trim()||undefined;
   data.cta.titulo=$('fCtaTitulo').value;data.cta.texto=$('fCtaTexto').value;
   data.cta.botao=$('fCtaBotao').value;data.cta.zap=$('fCtaZap').value;
   data.bloco=$('fBloco').value;data.rodape=$('fRodape').value;data.desapego=$('fDesapego').checked;data.desapegoImg=$('fDesapegoImg').value;

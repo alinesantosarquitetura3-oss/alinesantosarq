@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Imersão Infinity · Aline Santos Arquitetos</title>
+<meta name="description" content="Fotos da Imersão Infinity, do Studio GC8, em São Mateus (ES), com Aline Santos e Fabiana Costa.">
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0A0A0A;--card:#0D0F0D;--line:#2A2724;--cream:#F3F0EA;--text:#D8D5CD;--muted:#A79E92;--accent:#BE6718}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Jost',Helvetica,Arial,sans-serif;font-weight:300}
+.wrap{max-width:980px;margin:0 auto;padding:28px max(16px,env(safe-area-inset-right,0px)) 48px max(16px,env(safe-area-inset-left,0px))}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid var(--line);padding-bottom:18px}
+header img{display:block;height:auto}
+.kicker{margin:32px 0 8px;font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--accent)}
+h1{margin:0 0 6px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:clamp(34px,6vw,52px);line-height:1.05;color:var(--cream)}
+h1 em{color:var(--accent)}
+.sub{margin:0 0 24px;color:var(--muted)}
+.car{position:relative;background:var(--card);border:1px solid var(--line);aspect-ratio:3/2;overflow:hidden;touch-action:pan-y}
+.car img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .45s}
+.car img.on{opacity:1}
+.nav{position:absolute;top:50%;transform:translateY(-50%);width:52px;height:52px;border-radius:50%;border:1.5px solid rgba(243,240,234,.8);background:rgba(10,10,10,.55);color:var(--cream);font-size:26px;line-height:1;cursor:pointer;display:grid;place-items:center}
+.nav:hover{background:var(--accent);border-color:var(--accent)}
+.nav:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.prev{left:14px}.next{right:14px}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:12px;min-height:24px}
+.cap{font-size:14px;font-style:italic;color:var(--muted)}
+.dots{display:flex;gap:8px}
+.dots button{width:10px;height:10px;border-radius:50%;border:0;padding:0;background:rgba(243,240,234,.35);cursor:pointer}
+.dots button.on{background:var(--accent)}
+.cta{margin-top:40px;border-top:1px solid var(--line);padding-top:32px;text-align:center}
+.cta h2{margin:0 0 10px;font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:32px;color:var(--cream)}
+.cta p{margin:0 0 22px;color:var(--muted)}
+.btn{display:inline-block;background:var(--accent);color:#0A0A0A;text-decoration:none;font-size:12px;font-weight:500;letter-spacing:2px;text-transform:uppercase;padding:16px 30px}
+@media (prefers-reduced-motion:reduce){.car img{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="assets/cafezinho-logo-n02.png" alt="Cafezinho Coado com Arquitetura · Nº 2" width="184">
+    <img src="assets/logo-alma.png" alt="alinesantos | arq — arquitetura com alma" width="160">
+  </header>
+  <p class="kicker">— Bastidor da Nº 02</p>
+  <h1>Imersão <em>Infinity</em></h1>
+  <p class="sub">Studio GC8 · Assenor, São Mateus (ES) · 28 e 29 de novembro de 2026</p>
+
+  <div class="car" id="car" aria-roledescription="carrossel" aria-label="Fotos da Imersão Infinity">
+    <img class="on" src="assets/imersao/g1.jpg" alt="No painel da Imersão Infinity">
+    <img src="assets/imersao/g2.jpg" alt="Aline Santos com o microfone durante a imersão" loading="lazy">
+    <img src="assets/imersao/g3.jpg" alt="Segundo dia, notebooks abertos" loading="lazy">
+    <img src="assets/imersao/g4.jpg" alt="Atenção ao conteúdo, com o notebook aberto" loading="lazy">
+    <img src="assets/imersao/g5.jpg" alt="Concentração na sala da Assenor" loading="lazy">
+    <button class="nav prev" id="prev" type="button" aria-label="Foto anterior">‹</button>
+    <button class="nav next" id="next" type="button" aria-label="Próxima foto">›</button>
+  </div>
+  <div class="bar"><span class="cap" id="cap" aria-live="polite"></span><div class="dots" id="dots"></div></div>
+
+  <div class="cta">
+    <h2>Quer ver seu espaço antes de decidir?</h2>
+    <p>Me conte em uma conversa de 20 minutos, sem compromisso.</p>
+    <a class="btn" href="https://wa.me/5562984089202?text=Ol%C3%A1%20Aline%2C%20vi%20as%20fotos%20da%20imers%C3%A3o%20e%20quero%20ver%20meu%20espa%C3%A7o%20antes%20de%20decidir.">Quero conversar</a>
+  </div>
+</div>
+<script>
+(function(){
+  var imgs=[].slice.call(document.querySelectorAll('#car img')),i=0,dots=document.getElementById('dots'),cap=document.getElementById('cap');
+  imgs.forEach(function(_,k){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Foto '+(k+1));b.onclick=function(){go(k)};dots.appendChild(b)});
+  function go(n){i=(n+imgs.length)%imgs.length;imgs.forEach(function(im,k){im.classList.toggle('on',k===i)});[].forEach.call(dots.children,function(d,k){d.classList.toggle('on',k===i)});cap.textContent=imgs[i].alt+' · '+(i+1)+'/'+imgs.length}
+  document.getElementById('prev').onclick=function(){go(i-1)};
+  document.getElementById('next').onclick=function(){go(i+1)};
+  document.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')go(i-1);if(e.key==='ArrowRight')go(i+1)});
+  var x0=null,car=document.getElementById('car');
+  car.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  car.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>40)go(i+(dx<0?1:-1));x0=null});
+  go(0);
+})();
+</script>
+</body>
+</html>
